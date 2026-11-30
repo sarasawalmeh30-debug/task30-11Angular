@@ -1,0 +1,15 @@
+@if(isLoading) {
+
+  <p>Loading categories...</p>
+
+} @else {
+
+  @for(category of categories; track category) {
+
+    <div style="border: 1px solid black; padding: 20px; margin: 10px;">
+      <h3>{{ category }}</h3>
+    </div>
+
+  }
+
+}
